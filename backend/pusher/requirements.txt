@@ -70,13 +70,13 @@ deepgram-sdk==4.8.1
 cryptography==46.0.7
 
 # Image processing (via tools/__init__ -> file_tools -> chat_file -> PIL)
-pillow==12.2.0
+pillow==13.0.0
 
 # Utilities
 python-dotenv==1.2.2
 tenacity==8.2.3
 python-dateutil==2.9.0.post0
-orjson==3.11.6
+orjson==3.13.0
 tiktoken==0.7.0
 jiwer==3.0.4
 python-ulid==3.0.0

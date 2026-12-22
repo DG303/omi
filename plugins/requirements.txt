@@ -113,12 +113,12 @@ nbclient==0.10.4
 nbconvert==7.17.1
 nbformat==5.10.4
 nest-asyncio==1.6.0
-notebook==7.5.6
+notebook==7.6.3
 notebook-shim==0.2.4
 numpy==2.4.6
 openai==2.38.0
 opencv-python==4.13.0.92
-orjson==3.11.9
+orjson==3.13.0
 ormsgpack==1.12.2
 overrides==7.7.0
 packaging==26.2
